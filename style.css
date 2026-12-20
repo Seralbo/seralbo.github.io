@@ -311,7 +311,7 @@ img {
 }
 
 /* スマホ表示（iPhone 17の画面幅をカバーするブレイクポイント） */
-@media (max-width: 440px) {
+@media (max-width: 768px) {
   .menu-toggle {
     display: block;
   }
