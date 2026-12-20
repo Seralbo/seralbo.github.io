@@ -18,7 +18,14 @@
   <header class="site-header">
     <div class="header-inner">
       <a href="#top" class="brand-logo">Seralbo</a>
-      <nav class="site-nav">
+
+      <!-- ハンバーガーボタン（スマホ時のみ表示） -->
+      <button class="menu-toggle" aria-label="メニューを開く" aria-expanded="false" aria-controls="site-nav">
+        <span class="menu-line"></span>
+        <span class="menu-line"></span>
+      </button>
+
+      <nav id="site-nav" class="site-nav">
         <a href="#concept">Concept</a>
         <a href="#menu">Menu</a>
         <a href="#process">Process</a>
@@ -157,5 +164,23 @@
     <p>&copy; Seralbo. All rights reserved.</p>
   </footer>
 
+  <script>
+    const menuToggle = document.querySelector('.menu-toggle');
+    const siteNav = document.querySelector('.site-nav');
+
+    menuToggle.addEventListener('click', () => {
+      const isOpen = siteNav.classList.toggle('is-open');
+      menuToggle.classList.toggle('is-open', isOpen);
+      menuToggle.setAttribute('aria-expanded', isOpen);
+    });
+
+    siteNav.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        siteNav.classList.remove('is-open');
+        menuToggle.classList.remove('is-open');
+        menuToggle.setAttribute('aria-expanded', 'false');
+      });
+    });
+  </script>
 </body>
 </html>
