@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Seralbo | 仕立屋</title>
+  <meta name="description" content="Seralbo（セラルボ）。白を蒔くように、時間と体に馴染む静かな装いを仕立てます。完全予約制。">
+  
+  <!-- Google Fonts: しっぽり明朝 & Cormorant Garamond -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Shippori+Mincho:wght@400;500&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#top" class="brand-logo">Seralbo</a>
+      <nav class="site-nav">
+        <a href="#concept">Concept</a>
+        <a href="#menu">Menu</a>
+        <a href="#reserve">Reserve</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-image-wrap">
+        <!-- 写真を置く場合は images/hero.jpg に配置してコメントを外してください -->
+        <!-- <img src="images/hero.jpg" alt="Seralbo 仕立ての風景" class="hero-image"> -->
+        <div class="image-placeholder">
+          <span>images/hero.jpg（自然光・生地や空間の縦/横写真）</span>
+        </div>
+      </div>
+      <div class="hero-text">
+        <h1>Seralbo</h1>
+        <p class="hero-sub">白を蒔く、静かな仕立て。</p>
+      </div>
+    </section>
+
+    <!-- Concept Section -->
+    <section id="concept" class="section">
+      <div class="container narrow">
+        <h2 class="section-title">Concept</h2>
+        <p class="lead-text">
+          流行を追うためではなく、<br>
+          時間とともに持ち主の佇まいに溶け込んでいく一着を。
+        </p>
+        <p class="body-text">
+          「Seralbo（セラルボ）」という名前は、ラテン語の「蒔く（sero）」と「白（albo）」に由来します。真っ白な余白に小さな種を蒔くように、素材本来の質感や手仕事の跡を大切にしながら、日々の暮らしや節目に静かに寄り添う服を仕立てます。
+        </p>
+      </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="section bg-subtle">
+      <div class="container narrow">
+        <h2 class="section-title">Menu</h2>
+        <p class="section-note">完全予約制・店頭決済にて承っております。</p>
+        
+        <dl class="menu-list">
+          <div class="menu-item">
+            <dt>Bespoke / Order</dt>
+            <dd>
+              <span class="menu-desc">ジャケット・スーツ・トラウザーズ等のオーダー</span>
+              <span class="menu-price">¥〇〇,〇〇〇〜（納期目安：約〇ヶ月）</span>
+            </dd>
+          </div>
+          <div class="menu-item">
+            <dt>Alteration / Repair</dt>
+            <dd>
+              <span class="menu-desc">着丈・袖丈調整、お直し、リペア</span>
+              <span class="menu-price">¥〇,〇〇〇〜（内容によりお見積り）</span>
+            </dd>
+          </div>
+          <div class="menu-item">
+            <dt>Consultation</dt>
+            <dd>
+              <span class="menu-desc">生地選び・スタイリング・お直しのご相談</span>
+              <span class="menu-price">無料（要予約）</span>
+            </dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- Reserve Section -->
+    <section id="reserve" class="section">
+      <div class="container narrow">
+        <h2 class="section-title">Reserve &amp; Contact</h2>
+        <p class="body-text center">
+          ゆっくりとお話ししながらお仕立てするため、完全予約制とさせていただいております。<br>
+          ご予約・お問い合わせは、InstagramのDMまたはメールよりご連絡ください。
+        </p>
+        
+        <div class="contact-links">
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener" class="text-link">Instagram DM</a>
+          <span class="divider">/</span>
+          <a href="mailto:info@example.com" class="text-link">info@example.com</a>
+        </div>
+        
+        <p class="location-note">
+          営業：不定休（完全予約制）<br>
+          決済：店頭決済のみ（現金・クレジットカード等）
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; Seralbo. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
